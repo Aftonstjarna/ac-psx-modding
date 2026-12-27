@@ -1,0 +1,8 @@
+mission-editor/target/
+target/
+__pycache__/
+*.pyc
+*.obj
+stage_grid.png
+stage_preview.mtl
+.DS_Store
